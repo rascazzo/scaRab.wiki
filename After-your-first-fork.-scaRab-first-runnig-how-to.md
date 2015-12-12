@@ -14,5 +14,13 @@ To run this web app in testing local mode you must follow this points:
 - update your imported project with Maven to solve dipendencies.
 - Come in some source first modified: a) define create your filesystem properties file to connection. b) add its path in WEB-INF/dbContext.xml file at PropertyPlaceholderConfigurer bean.
 - In context.xml (Tomcat) set these Environment variables: a) _internalResourceScarabPath_ (the filesystem path for resource file. At now for resource scaRab package there is a half config. You must define the sub-path between your catalina path as until resource package) b) _externalResourceScarabPath_ (value this if you want add custom resources). c) end _sessionCookiePath_  
+- create a Mysql new DB
+- import the dump file (.sql in root)
+- create e Mongo new DB
+- Please, keep in mind the /ScarabWeb absolute folder path, with folder name.
+- Insert a row in Mysql newdbname.param table value of previous path with _WebContentPath_ like field name. 
+
+
+
 
    
