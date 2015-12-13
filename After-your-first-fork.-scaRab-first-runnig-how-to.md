@@ -1,4 +1,5 @@
 Welcome to the scaRab wiki!
+Keep caml! This is not a double click!!!
 
 To run this web app in testing local mode you must follow this points: 
 - create e **namedomain** in your hosts file.
