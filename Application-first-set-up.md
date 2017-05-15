@@ -1,0 +1,3 @@
+1. Set in param mysql table the param _name_ > WebContentPath with the filesystem path that it will contain the base folder for XML and Xslt file
+2. Set in param mysql table the param _name_ > sidebarType with the type of your app sidebar _(DB_ or _XML_)
+3. Set in param mysql table the param _name_ > WebContentRoot the filesystem path that it will contain the base folder for Others your web files  
